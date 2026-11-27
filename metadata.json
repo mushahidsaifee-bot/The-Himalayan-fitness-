@@ -1,0 +1,6 @@
+{
+  "name": "Himalayan Fitness Gym — Rishikesh",
+  "description": "Himalayan Fitness Gym in Bharat Vihar, Rishikesh. Modern imported equipment, separate cardio and yoga areas, CrossFit, Hyrox, kickboxing, personal training, and 5.0/5.0 Google rating across 201 reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
